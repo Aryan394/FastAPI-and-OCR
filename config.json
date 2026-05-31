@@ -1,0 +1,32 @@
+{
+    "upload_dir": "uploads",
+
+    "boundary": {
+        "xmin": 0.03,
+        "ymin": 0.10,
+        "xmax": 0.95,
+        "ymax": 0.70
+    },
+
+
+    "english_regex": "^[A-Za-z0-9\\s.,:/_()&°-]+$",
+
+    "camera": {
+        "uvc_index": 0,
+        "capture_count": 3,
+        "uvc_initial_delay": 5.0,
+        "uvc_interval": 0.5,
+        "save_directory": "captures",
+        "log_directory": "logs",
+        "frame_width": 2560,
+        "frame_height": 1440,
+        "focus": 20,
+        "exposure": -7,
+        "gain": 0,
+        "white_balance": 4500
+    },
+
+    "ocr": {
+        "device": "cpu"
+    }
+}
